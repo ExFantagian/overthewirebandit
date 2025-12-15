@@ -1,0 +1,10 @@
+──(kali㉿kali)-[~]
+└─$ git clone ssh://bandit27-git@bandit.labs.overthewire.org:2220/home/bandit27-git/repo
+┌──(kali㉿kali)-[~]
+└─$ cd repo                                                                                                        
+┌──(kali㉿kali)-[~/repo]
+└─$ ls
+README                                                                                             
+┌──(kali㉿kali)-[~/repo]
+└─$ cat README
+The password to the next level is: Yz9IpL0sBcCeuG7m9uQFt8ZNpS4HZRcN
